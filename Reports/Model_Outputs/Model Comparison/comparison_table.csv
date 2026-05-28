@@ -1,0 +1,7 @@
+﻿Metric,Logistic Regression,Random Forest,Winner
+AUC,0.847,0.858,RF
+Precision@1%,0.48,0.5,RF
+Precision@3%,0.37,0.39,RF
+Precision@5%,0.33,0.35,RF
+Recall,0.73,0.73,Tie
+Lift@5%,7.23,7.7,RF

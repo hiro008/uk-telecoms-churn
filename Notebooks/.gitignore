@@ -1,0 +1,11 @@
+# Ignore large files
+data/
+*.csv
+*.xlsx
+*.pkl
+*.html
+reports/code_outputs/
+reports/model_outputs/
+
+
+
